@@ -11,7 +11,7 @@ compat: 总线协议 v1；alice-workbench 应用只读同一批标准产物（tr
 # dsh-agent-cluster
 
 ![version](https://img.shields.io/badge/version-0.1.0-blue)
-![license](https://img.shields.io/badge/license-MIT-green)
+![license](https://img.shields.io/badge/license-PolyForm_Noncommercial_1.0.0-orange)
 ![tests](https://img.shields.io/badge/tests-175%20passed-brightgreen)
 ![node](https://img.shields.io/badge/node-%E2%89%A520-informational)
 
@@ -191,7 +191,7 @@ pnpm typecheck
 
 ## License
 
-MIT © jonah791
+PolyForm Noncommercial License 1.0.0 © jonah791
 
 ---
 
